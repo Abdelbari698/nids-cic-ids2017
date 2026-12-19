@@ -1,0 +1,32 @@
+===== ann_seuil | test =====
+Accuracy          : 0.9984
+F1 macro          : 0.9388
+Recall macro      : 0.9086
+Precision macro   : 0.9922
+FPR (fausses alertes)      : 0.0502%  (140 flux normaux signalés)
+FNR (attaques manquées)    : 0.7343%  (370 attaques non détectées)
+
+Rapport par classe :
+              precision    recall  f1-score   support
+
+      Normal     0.9987    0.9995    0.9991    278937
+         DoS     0.9957    0.9930    0.9943     29011
+        DDoS     0.9995    0.9997    0.9996     19199
+    PortScan     0.9673    0.9603    0.9638       277
+  BruteForce     0.9978    0.9752    0.9864      1372
+   WebAttack     0.9868    0.9255    0.9551       322
+         Bot     1.0000    0.5072    0.6730       209
+
+    accuracy                         0.9984    329327
+   macro avg     0.9922    0.9086    0.9388    329327
+weighted avg     0.9984    0.9984    0.9984    329327
+
+Matrice de confusion (nombres ; lignes = vraie classe) :
+            Normal    DoS   DDoS  PortScan  BruteForce  WebAttack  Bot
+Normal      278797    118      9         9           3          1    0
+DoS            202  28808      0         0           0          1    0
+DDoS             5      0  19194         0           0          0    0
+PortScan         2      7      0       266           0          2    0
+BruteForce      34      0      0         0        1338          0    0
+WebAttack       24      0      0         0           0        298    0
+Bot            103      0      0         0           0          0  106

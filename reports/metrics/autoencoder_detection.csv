@@ -1,0 +1,10 @@
+classe,flux,signales,taux_signales,jeu,xgb_signales,xgb_taux
+Bot,209,0,0.0,test,,
+BruteForce,1372,0,0.0,test,,
+DDoS,19199,6553,0.3413198604093963,test,,
+DoS,29011,22870,0.7883216710902761,test,,
+Normal,278937,2800,0.0100381089636728,test,,
+PortScan,277,52,0.18772563176895307,test,,
+WebAttack,322,0,0.0,test,,
+Heartbleed,7,6,0.8571428571428571,inconnues,0.0,0.0
+Infiltration,35,12,0.34285714285714286,inconnues,0.0,0.0

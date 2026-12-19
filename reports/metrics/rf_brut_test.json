@@ -1,0 +1,17 @@
+{
+  "accuracy": 0.9989797374645869,
+  "precision_macro": 0.9500189609110521,
+  "recall_macro": 0.9528691972637894,
+  "f1_macro": 0.9513570507172944,
+  "precision_weighted": 0.9989909584263765,
+  "recall_weighted": 0.9989797374645869,
+  "f1_weighted": 0.9989848725804695,
+  "binary_TN": 278766,
+  "binary_FP": 171,
+  "binary_FN": 156,
+  "binary_TP": 50234,
+  "FPR": 0.0006130416545671603,
+  "FNR": 0.0030958523516570746,
+  "detection_rate": 0.9969041476483429,
+  "predict_seconds": 1.6033782958984375
+}

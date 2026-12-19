@@ -1,0 +1,32 @@
+===== ann_poids_attenues | val =====
+Accuracy          : 0.9970
+F1 macro          : 0.9290
+Recall macro      : 0.9548
+Precision macro   : 0.9118
+FPR (fausses alertes)      : 0.2352%  (656 flux normaux signalés)
+FNR (attaques manquées)    : 0.6192%  (312 attaques non détectées)
+
+Rapport par classe :
+              precision    recall  f1-score   support
+
+      Normal     0.9989    0.9976    0.9983    278936
+         DoS     0.9864    0.9930    0.9897     29011
+        DDoS     0.9970    0.9995    0.9983     19199
+    PortScan     0.9532    0.9532    0.9532       278
+  BruteForce     0.9722    0.9701    0.9712      1371
+   WebAttack     0.8941    0.8941    0.8941       321
+         Bot     0.5804    0.8762    0.6983       210
+
+    accuracy                         0.9970    329326
+   macro avg     0.9118    0.9548    0.9290    329326
+weighted avg     0.9972    0.9970    0.9971    329326
+
+Matrice de confusion (nombres ; lignes = vraie classe) :
+            Normal    DoS   DDoS  PortScan  BruteForce  WebAttack  Bot
+Normal      278280    385     57        13          38         30  133
+DoS            201  28807      0         0           0          3    0
+DDoS             8      1  19190         0           0          0    0
+PortScan         3      9      0       265           0          1    0
+BruteForce      41      0      0         0        1330          0    0
+WebAttack       33      1      0         0           0        287    0
+Bot             26      0      0         0           0          0  184

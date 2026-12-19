@@ -1,0 +1,25 @@
+{
+  "percentile_seuil": 99.0,
+  "seuil": 0.2747146785259247,
+  "train_seconds": 69.14040756225586,
+  "epochs": 30,
+  "test_FPR": 0.0100381089636728,
+  "test_taux_detection_attaques": 0.5849374875967454,
+  "test_fausses_alertes": 2800,
+  "inconnues": {
+    "Heartbleed": {
+      "flux": 7,
+      "ae_signales": 6,
+      "xgb_signales": 0
+    },
+    "Infiltration": {
+      "flux": 35,
+      "ae_signales": 12,
+      "xgb_signales": 0
+    }
+  },
+  "xgb_classes_inconnues": {
+    "Heartbleed -> Normal": 7,
+    "Infiltration -> Normal": 35
+  }
+}

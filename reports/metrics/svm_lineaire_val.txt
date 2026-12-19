@@ -1,0 +1,32 @@
+===== svm_lineaire | val =====
+Accuracy          : 0.9874
+F1 macro          : 0.8161
+Recall macro      : 0.9290
+Precision macro   : 0.7528
+FPR (fausses alertes)      : 1.1673%  (3,256 flux normaux signalés)
+FNR (attaques manquées)    : 1.5162%  (764 attaques non détectées)
+
+Rapport par classe :
+              precision    recall  f1-score   support
+
+      Normal     0.9972    0.9883    0.9928    278936
+         DoS     0.9237    0.9765    0.9494     29011
+        DDoS     0.9926    0.9980    0.9953     19199
+    PortScan     0.4928    0.8669    0.6284       278
+  BruteForce     0.8976    0.9657    0.9304      1371
+   WebAttack     0.5934    0.8411    0.6959       321
+         Bot     0.3722    0.8667    0.5207       210
+
+    accuracy                         0.9874    329326
+   macro avg     0.7528    0.9290    0.8161    329326
+weighted avg     0.9889    0.9874    0.9879    329326
+
+Matrice de confusion (nombres ; lignes = vraie classe) :
+            Normal    DoS   DDoS  PortScan  BruteForce  WebAttack  Bot
+Normal      275680   2315    143       223         134        135  306
+DoS            595  28330      0        22          17         47    0
+DDoS            36      3  19160         0           0          0    0
+PortScan        13     22      0       241           0          1    1
+BruteForce      41      1      0         3        1324          2    0
+WebAttack       51      0      0         0           0        270    0
+Bot             28      0      0         0           0          0  182

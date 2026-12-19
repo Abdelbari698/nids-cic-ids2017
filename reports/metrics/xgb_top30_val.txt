@@ -1,0 +1,32 @@
+===== xgb_top30 | val =====
+Accuracy          : 0.9642
+F1 macro          : 0.7008
+Recall macro      : 0.9777
+Precision macro   : 0.6690
+FPR (fausses alertes)      : 4.1486%  (11,572 flux normaux signalés)
+FNR (attaques manquées)    : 0.2560%  (129 attaques non détectées)
+
+Rapport par classe :
+              precision    recall  f1-score   support
+
+      Normal     0.9995    0.9585    0.9786    278936
+         DoS     0.9775    0.9957    0.9865     29011
+        DDoS     0.9967    0.9986    0.9976     19199
+    PortScan     0.9010    0.9820    0.9398       278
+  BruteForce     0.7146    0.9752    0.8248      1371
+   WebAttack     0.0524    0.9813    0.0994       321
+         Bot     0.0412    0.9524    0.0790       210
+
+    accuracy                         0.9642    329326
+   macro avg     0.6690    0.9777    0.7008    329326
+weighted avg     0.9946    0.9642    0.9783    329326
+
+Matrice de confusion (nombres ; lignes = vraie classe) :
+            Normal    DoS   DDoS  PortScan  BruteForce  WebAttack   Bot
+Normal      267364    659     63         2         534       5661  4653
+DoS             81  28886      1        28           0         15     0
+DDoS            21      4  19172         0           0          0     2
+PortScan         2      2      0       273           0          1     0
+BruteForce       9      0      0         0        1337         25     0
+WebAttack        6      0      0         0           0        315     0
+Bot             10      0      0         0           0          0   200

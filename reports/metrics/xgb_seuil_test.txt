@@ -1,0 +1,32 @@
+===== xgb_seuil | test =====
+Accuracy          : 0.9992
+F1 macro          : 0.9534
+Recall macro      : 0.9719
+Precision macro   : 0.9395
+FPR (fausses alertes)      : 0.0609%  (170 flux normaux signalés)
+FNR (attaques manquées)    : 0.1429%  (72 attaques non détectées)
+
+Rapport par classe :
+              precision    recall  f1-score   support
+
+      Normal     0.9997    0.9994    0.9996    278937
+         DoS     0.9980    0.9989    0.9985     29011
+        DDoS     0.9999    0.9998    0.9998     19199
+    PortScan     0.9677    0.9747    0.9712       277
+  BruteForce     1.0000    0.9978    0.9989      1372
+   WebAttack     0.9846    0.9907    0.9876       322
+         Bot     0.6263    0.8421    0.7184       209
+
+    accuracy                         0.9992    329327
+   macro avg     0.9395    0.9719    0.9534    329327
+weighted avg     0.9993    0.9992    0.9993    329327
+
+Matrice de confusion (nombres ; lignes = vraie classe) :
+            Normal    DoS   DDoS  PortScan  BruteForce  WebAttack  Bot
+Normal      278767     54      2         5           0          4  105
+DoS             26  28980      0         4           0          1    0
+DDoS             4      0  19195         0           0          0    0
+PortScan         3      4      0       270           0          0    0
+BruteForce       3      0      0         0        1369          0    0
+WebAttack        3      0      0         0           0        319    0
+Bot             33      0      0         0           0          0  176

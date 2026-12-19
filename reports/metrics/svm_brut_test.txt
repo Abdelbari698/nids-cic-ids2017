@@ -1,0 +1,32 @@
+===== svm_brut | test =====
+Accuracy          : 0.9958
+F1 macro          : 0.9004
+Recall macro      : 0.9607
+Precision macro   : 0.8604
+FPR (fausses alertes)      : 0.3087%  (861 flux normaux signalés)
+FNR (attaques manquées)    : 0.8077%  (407 attaques non détectées)
+
+Rapport par classe :
+              precision    recall  f1-score   support
+
+      Normal     0.9985    0.9969    0.9977    278937
+         DoS     0.9836    0.9861    0.9849     29011
+        DDoS     0.9961    0.9989    0.9975     19199
+    PortScan     0.7781    0.9747    0.8654       277
+  BruteForce     0.9377    0.9767    0.9568      1372
+   WebAttack     0.8588    0.9255    0.8909       322
+         Bot     0.4701    0.8660    0.6094       209
+
+    accuracy                         0.9958    329327
+   macro avg     0.8604    0.9607    0.9004    329327
+weighted avg     0.9962    0.9958    0.9959    329327
+
+Matrice de confusion (nombres ; lignes = vraie classe) :
+            Normal    DoS   DDoS  PortScan  BruteForce  WebAttack  Bot
+Normal      278076    473     68        21          55         40  204
+DoS            300  28607      7        56          34          7    0
+DDoS            21      0  19178         0           0          0    0
+PortScan         2      3      0       270           0          2    0
+BruteForce      32      0      0         0        1340          0    0
+WebAttack       24      0      0         0           0        298    0
+Bot             28      0      0         0           0          0  181

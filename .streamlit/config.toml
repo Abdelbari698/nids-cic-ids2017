@@ -1,0 +1,17 @@
+# Les CSV de CIC-IDS2017 peuvent dépasser 200 Mo (limite par défaut de Streamlit)
+[server]
+maxUploadSize = 200
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+# Thème clair, bleu « sécurité » (le reste du style est dans app/ui.py)
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#EEF3FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F1B3D"

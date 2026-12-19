@@ -1,0 +1,16 @@
+# Dépendances de l'application en ligne : mêmes versions que l'entraînement
+# (requirements-lock.txt), indispensable pour recharger les modèles enregistrés.
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+scikit-learn==1.9.1
+scipy==1.18.1
+xgboost==3.4.1
+tensorflow==2.21.0
+keras==3.15.1
+h5py==3.14.0
+joblib==1.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.1.0
+streamlit==1.67.0

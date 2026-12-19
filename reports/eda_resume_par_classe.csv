@@ -1,0 +1,8 @@
+classe,Flow Duration,Total Fwd Packets,Total Backward Packets,Flow Bytes/s,Packet Length Mean,Init_Win_bytes_forward
+Normal,57901.0,2.0,2.0,3761.4424,66.6,60.0
+DoS,8.5886264e+07,6.0,6.0,122.894585,850.8571,251.0
+DDoS,1.8797725e+06,4.0,4.0,159.96245,833.5,256.0
+PortScan,700.0,2.0,1.0,4059.406,2.4,29200.0
+BruteForce,9.092172e+06,9.0,15.0,353.2813,11.8,29200.0
+WebAttack,5.4830145e+06,3.0,1.0,0.0,0.0,29200.0
+Bot,89845.5,4.0,3.0,3992.7202,35.8,8192.0
